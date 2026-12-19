@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impact Group Stores – Stock-Taking Report</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="form">
+<div class="page">
+  <header id="hdr"></header>
+  <nav id="nav"></nav>
+  <section class="info">
+    <label>Store Name: <input id="store"></label>
+    <label>Date of Stock Take: <input id="date" type="date"></label>
+  </section>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>No.</th><th>Product</th><th>Stock Level</th><th>Cases / Boxes</th><th>Loose Units</th><th>Total Units</th><th>Remarks</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <section class="shortages">
+    <h3><i>!</i> STOCK SHORTAGES</h3>
+    <div class="body"><b>Items not available / insufficient stock:</b><textarea id="shortages" aria-label="Stock shortages"></textarea></div>
+  </section>
+  <section class="signoff">
+    <div class="sign"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg></div><div style="flex:1"><span>Stock Taker Name:</span><input id="taker"></div></div>
+    <div class="sign"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M14 6l4 4"/></svg></div><div style="flex:1"><span>Signature:</span><input id="sig"></div></div>
+    <div class="sign"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></div><div style="flex:1"><span>Date:</span><input id="sdate" type="date"></div></div>
+  </section>
+  <div class="tagline">TOGETHER WE MAKE A DIFFERENCE</div>
+  <div class="actions">
+    <button id="save" type="button">Save report</button>
+    <button id="edit" type="button" hidden>Edit this report</button>
+    <button class="alt" type="button" onclick="window.print()">Print or save as PDF</button>
+  </div>
+  <div id="msg" role="status"></div>
+  <div class="corner"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

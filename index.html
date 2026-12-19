@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impact Group Stores – Past Reports</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="list">
+<div class="page">
+  <header id="hdr"></header>
+  <nav id="nav"></nav>
+  <div class="table-wrap" style="margin-top:18px">
+    <table class="list">
+      <thead><tr><th>Date</th><th>Store</th><th>Stock taker</th><th>Status</th><th></th></tr></thead>
+      <tbody id="list"></tbody>
+    </table>
+  </div>
+  <p class="note">Reports saved with the Save button are kept in this browser only. To let everyone with access see a new report, click the button below, put the downloaded <b>reports.json</b> in your website folder (replacing the old one) and upload the folder again.</p>
+  <div class="actions"><button id="export" type="button">Download reports.json</button></div>
+  <div id="msg" role="status"></div>
+  <div class="corner"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

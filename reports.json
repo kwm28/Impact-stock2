@@ -1,0 +1,13 @@
+[
+  {
+    "id": "2026-11-30", "date": "2026-11-30", "store": "stores",
+    "rows": [
+      {"c":"1641","l":"","r":""},{"c":"676","l":"","r":""},{"c":"0","l":"0","r":""},{"c":"30","l":"0","r":""},
+      {"c":"436","l":"","r":""},{"c":"16","l":"","r":""},{"c":"693","l":"","r":""},{"c":"104","l":"","r":""},
+      {"c":"42","l":"","r":""},{"c":"0","l":"0","r":""},{"c":"84","l":"","r":""},{"c":"349","l":"","r":""}
+    ],
+    "shortages": "Warehouse is short of Provita and Beacon.\nFour boxes of Beacon were returned to stores due to the product expiring within 5 months.",
+    "taker": "khanyo mjali", "signature": "k.m", "signDate": "2026-11-30",
+    "savedAt": "2026-11-30T00:00:00.000Z"
+  }
+]
